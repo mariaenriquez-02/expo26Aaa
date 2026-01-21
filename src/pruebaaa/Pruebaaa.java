@@ -10,7 +10,8 @@ public class Pruebaaa {
    
     public static void main(String[] args) {
         System.out.println("Hola mundo en Java");
-       
+        System.out.println("Qinto");
+        
         
     }
     
